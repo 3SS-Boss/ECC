@@ -339,6 +339,7 @@
         "skills/config-gc",
         "skills/context-budget",
         "skills/delivery-gate",
+        "skills/config-health",
         "skills/ecc-guide",
         "skills/ecc-recipes",
         "skills/growth-log",
